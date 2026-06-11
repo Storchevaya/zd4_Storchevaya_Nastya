@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\creditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:creditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\maintabbedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:maintabbedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\creditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:creditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\ratespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:ratespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|c:\\users\\\u043D\u0430\u0441\u0442\u044E\u0448\u0430\\desktop\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_storchevaya\\ratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8449A673-B022-40B5-A7F6-57798C2B4490}|zd4_Storchevaya.csproj|solutionrelative:ratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RatesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\RatesPage.xaml.cs",
+              "RelativeDocumentMoniker": "RatesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\RatesPage.xaml.cs",
+              "RelativeToolTip": "RatesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:03:55.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RatesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\RatesPage.xaml",
+              "RelativeDocumentMoniker": "RatesPage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\RatesPage.xaml",
+              "RelativeToolTip": "RatesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T05:01:45.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\CreditPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\CreditPage.xaml.cs",
+              "RelativeToolTip": "CreditPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwEsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:00:44.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\CreditPage.xaml",
+              "RelativeDocumentMoniker": "CreditPage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\CreditPage.xaml",
+              "RelativeToolTip": "CreditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T04:59:45.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainTabbedPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainTabbedPage.xaml",
+              "RelativeDocumentMoniker": "MainTabbedPage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainTabbedPage.xaml",
+              "RelativeToolTip": "MainTabbedPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T04:57:38.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:55:12.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:52:50.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\u0442\u044E\u0448\u0430\\Desktop\\\u0423\u041F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\zd4_Storchevaya\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T04:52:46.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

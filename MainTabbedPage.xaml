@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--навигация с вкладками-->
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            xmlns:local="clr-namespace:zd4_Storchevaya"
+            x:Class="zd4_Storchevaya.MainTabbedPage">
+
+    <local:CreditPage Title="Кредитный калькулятор"/>
+    <local:RatesPage Title="Курсы валют"/>
+
+</TabbedPage>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="zd4_Storchevaya" mvid="c8e1a2caed904f3a8854be1b39e77089">
+  <java-to-managed>
+    <entry java-name="crc644e83317ce1a9d4f0/MainActivity" managed-name="zd4_Storchevaya.MainActivity, zd4_Storchevaya" managed-type-token-id="33554444" />
+    <entry java-name="crc644e83317ce1a9d4f0/MainApplication" managed-name="zd4_Storchevaya.MainApplication, zd4_Storchevaya" managed-type-token-id="33554445" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc644e83317ce1a9d4f0/MainActivity" managed-name="zd4_Storchevaya.MainActivity, zd4_Storchevaya" managed-type-token-id="33554444" />
+    <entry java-name="crc644e83317ce1a9d4f0/MainApplication" managed-name="zd4_Storchevaya.MainApplication, zd4_Storchevaya" managed-type-token-id="33554445" />
+  </managed-to-java>
+</api>
