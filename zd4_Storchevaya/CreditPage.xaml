@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Storchevaya.CreditPage"
+             Title="Кредитный калькулятор">
+
+
+    <StackLayout Padding="20" Spacing="12">
+
+        <Label Text="Сумма кредита:"/>
+        <Entry x:Name="SumEntry" Placeholder="______" Keyboard="Numeric"/>
+
+        <Label Text="Срок (месяцев):"/>
+        <Entry x:Name="TermEntry" Placeholder="______" Keyboard="Numeric"/>
+
+        <Label Text="Вид платежа:"/>
+        <Picker x:Name="PaymentTypePicker" Title="______">
+            <Picker.Items>
+                <x:String>Аннуитетный</x:String>
+                <x:String>Дифференцированный</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <Label Text="Процентная ставка:"/>
+        <Slider x:Name="RateSlider" Minimum="0" Maximum="30" Value="5"/>
+        <Label x:Name="RateLabel" Text="5%" HorizontalOptions="Center"/>
+
+        <Label x:Name="MonthlyLabel" Text="Ежемесячный платеж: ______"/>
+        <Label x:Name="TotalLabel" Text="Общая сумма: ______"/>
+        <Label x:Name="OverpayLabel" Text="Переплата: ______"/>
+
+    </StackLayout>
+</ContentPage>
