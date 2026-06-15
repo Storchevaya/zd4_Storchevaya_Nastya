@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Storchevaya.WelcomePage">
+
+    <!-- Вертикальное расположение элементов, по центру экрана -->
+    <StackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="20" Padding="30">
+
+        <!-- Заголовок экрана приветствия -->
+        <Label Text="Welcome" 
+               FontSize="34" 
+               FontAttributes="Bold"
+               TextColor="LightBlue"
+               HorizontalOptions="Center"/>
+
+        <!-- Подпись для поля ввода имени -->
+        <Label Text="Username" 
+               FontSize="16"
+               TextColor="LightBlue"
+               HorizontalOptions="Start"
+               Margin="0,20,0,5"/>
+
+        <!-- Поле ввода имени пользователя -->
+        <Entry x:Name="UsernameEntry" 
+               Placeholder="Введите имя"
+               BackgroundColor="#F0F0F0"
+               TextColor="#2C3E50"
+               HeightRequest="50"
+               FontSize="16"/>
+
+        <!-- Подпись для поля ввода пароля -->
+        <Label Text="Password" 
+               FontSize="16"
+               TextColor="LightBlue"
+               HorizontalOptions="Start"
+               Margin="0,20,0,5"/>
+
+        <!-- Поле ввода пароля -->
+        <Entry x:Name="PasswordEntry" 
+               Placeholder="Введите пароль"
+               BackgroundColor="#F0F0F0"
+               TextColor="#2C3E50"
+               HeightRequest="50"
+               FontSize="16"
+               IsPassword="True"/>
+
+        <!-- Кнопка входа/регистрации -->
+        <Button x:Name="SignInButton" 
+                Text="Sign in" 
+                BackgroundColor="#2C3E50"
+                TextColor="White"
+                FontSize="18"
+                FontAttributes="Bold"
+                HeightRequest="50"
+                CornerRadius="5"
+                Clicked="OnSignInClicked"/>
+        
+        <!-- Сетка для расположения двух элементов в одной строке -->
+        <Grid ColumnDefinitions="Auto, Auto" ColumnSpacing="50" HorizontalOptions="Center" Margin="0,10,0,0">
+
+            <!-- Чекбокс "Запомнить меня" -->
+            <HorizontalStackLayout Grid.Column="0" Spacing="8">
+                <CheckBox x:Name="RememberCheckBox"/>
+                <Label Text="Remember me" 
+                       FontSize="14" 
+                       TextColor="LightBlue"
+                       VerticalTextAlignment="Center"/>
+            </HorizontalStackLayout>
+
+            <!-- "Я забыл пароль" с обработчиком нажатия -->
+            <Label Grid.Column="1" 
+                   Text="I forgot!" 
+                   FontSize="14"
+                   TextColor="#3498DB"
+                   TextDecorations="Underline">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnForgotTapped"/>
+                </Label.GestureRecognizers>
+            </Label>
+
+        </Grid>
+
+    </StackLayout>
+</ContentPage>
